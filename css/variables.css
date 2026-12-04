@@ -1,0 +1,9 @@
+/* Paleta da Gabriela: ameixa e bege das artes */
+:root {
+  --brand: #6b3a6b; --brand-strong: #5a315a; --brand-deep: #472647; --gold: #f3e6dc; --accent: #ae93ae; --wine: #1e101e; --wine-deep: #150c15;
+  --bg-1: #fdfaf9; --bg-2: #faf4ef; --bg-3: #f5ebe3; --bg-4: #5a315a; --bg-5: #4f2b4f; --bg-6: #472647; --bg-7: #361d36;
+  --text: #261f26; --text-muted: #5a4e5a; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f7eee6; --line: #f9f2ee;
+  --font-title: 'Playfair Display', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}
